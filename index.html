@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🥺 Sorry Nayra ❤️</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background: linear-gradient(135deg,#ff758c,#ff7eb3);
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+}
+
+.container{
+    background:rgba(255,255,255,0.15);
+    backdrop-filter: blur(10px);
+    padding:40px;
+    border-radius:25px;
+    max-width:900px;
+    text-align:center;
+    color:white;
+    box-shadow:0 0 25px rgba(0,0,0,0.2);
+}
+
+h1{
+    font-size:3rem;
+    margin-bottom:20px;
+    animation: glow 2s infinite alternate;
+}
+
+.heart{
+    font-size:80px;
+    animation: beat 1s infinite;
+}
+
+p{
+    margin-top:20px;
+    line-height:1.9;
+    font-size:18px;
+}
+
+button{
+    margin-top:30px;
+    padding:15px 35px;
+    border:none;
+    border-radius:50px;
+    background:white;
+    color:#ff4f81;
+    font-size:18px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    transform:scale(1.1);
+}
+
+#message{
+    display:none;
+    margin-top:25px;
+    font-size:24px;
+    font-weight:bold;
+    animation: fadeIn 1s ease;
+}
+
+@keyframes beat{
+    0%{transform:scale(1);}
+    50%{transform:scale(1.2);}
+    100%{transform:scale(1);}
+}
+
+@keyframes glow{
+    from{
+        text-shadow:0 0 10px white;
+    }
+    to{
+        text-shadow:0 0 25px white;
+    }
+}
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(20px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>🥺 Sorry Nayra ❤️</h1>
+
+    <div class="heart">💖</div>
+
+    <p>
+        Dear Nayra ❤️,<br><br>
+
+        Mujhe pata hai ki aap mujhse gussa hain, aur uski wajah main khud hoon.<br><br>
+
+        Kal raat bina bataye so jaana meri galti thi. Mera aapko ignore karne ka koi intention nahi tha, lekin phir bhi meri wajah se aapko bura laga aur uske liye main dil se sorry bolta hoon.<br><br>
+
+        Sach kahun to aap mere liye bahut special hain. Aapki baatein, aapki smile aur aapka saath meri life ko khushiyon se bhar deta hai. Jab aap naraz hoti hain to mujhe bhi bilkul achha nahi lagta.<br><br>
+
+        Main jaanta hoon ki ek simple "sorry" sab kuch theek nahi kar sakta, lekin main chahta hoon ki aap mere dil ki baat samjhein. Main apni galti maanta hoon aur promise karta hoon ki aage se bina bataye kabhi nahi soonga.<br><br>
+
+        Please mujhe maaf kar dijiye. 🥺❤️<br><br>
+
+        Aapki smile meri sabse badi khushi hai, aur main bas wahi smile phir se dekhna chahta hoon.<br><br>
+
+        Agar meri wajah se aapko thoda bhi dukh hua hai, to uska mujhe sach me afsos hai. Bas ek mauka de dijiye apni galti sudharne ka.<br><br>
+
+        🌹 I Am Truly Sorry, Nayra 🌹<br><br>
+
+        Forever Yours,<br>
+        Aman ❤️
+    </p>
+
+    <button onclick="showMessage()">💌 Open My Heart</button>
+
+    <div id="message">
+        🌹 Nayra, I Am Truly Sorry 🌹 <br><br>
+        Aap meri duniya hain ❤️ <br>
+        Please mujhe maaf kar dijiye 🥺
+    </div>
+
+</div>
+
+<script>
+function showMessage(){
+    document.getElementById("message").style.display = "block";
+}
+</script>
+
+</body>
+</html>
